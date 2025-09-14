@@ -1,0 +1,80 @@
+/* Main background color for the app */
+body {
+  background-color: #edede9;
+  font-family: "Inter", sans-serif;
+}
+
+/* Main container styling */
+.body{
+  background-color: #dcdcd9 ;
+  width: 90%;
+  height: 85vh;
+  margin: auto;
+  margin-top: 3vh; 
+  border-radius: 25px;
+  align-items: center;
+  align-content: center;
+  text-align: center;
+  box-shadow: 0 4px 8px 0 rgba(0,10,0,0.2), 0 6px 20px 0 rgba(0,0,0,0.19);
+}
+
+/* Navbar color override */
+.navG{
+  background-color: #495057 !important;
+}
+/* Navbar text color override */
+.navbar-brand{
+  color: white !important;
+  margin: auto;
+}
+
+/* Wordle table layout */
+.wordle-table{
+  margin: auto;
+  margin-top: 5vh;
+  border-collapse: separate !important;
+  border-spacing: 5px !important;
+}
+
+/* Wordle cell styling */
+.cell{
+  border: 1px solid black;
+  height: 50px;
+  width: 50px;
+  text-align: center;
+  font-size: 20px;
+  font-weight: bold;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: background 0.2s;
+}
+
+/* Cell color for correct letter and position */
+.cell-correct{
+  background-color: green;
+  color: white;
+}
+
+/* Cell color for correct letter, wrong position */
+.cell-present{
+  background-color: orange;
+  color: white;
+}
+
+/* Cell color for absent letter */
+.cell-absent{
+  background-color: grey;
+  color: white;
+}
+
+/* Flash effect for invalid word (row blinks red) */
+.cell-flash {
+  background-color: #ff4d4d !important;
+  animation: flash-red 0.2s linear;
+}
+
+@keyframes flash-red {
+  0% { background-color: #ff4d4d; }
+  80% { background-color: #ff4d4d; }
+  100% { background-color: inherit; }
+}
